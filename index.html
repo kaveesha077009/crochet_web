@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cilan Goldthred — Handmade Crochet Studio</title>
+  <meta
+    name="description"
+    content="Cilan Goldthred — Warm, heirloom-quality handmade crochet by Mom. Shop amigurumi, crochet bags, baby items, and cozy home decor in LKR, or order via WhatsApp."
+  />
+
+  <!-- Fonts: Fraunces (warm artisanal serif) + Plus Jakarta Sans (clean modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <p>
+        <span id="announcement-text">Hand-stitched in small batches with 100% soft cotton &amp; merino yarns</span>
+        <span class="dot-sep" aria-hidden="true">•</span>
+        <strong id="announcement-highlight">Custom colors &amp; gift wrapping available</strong>
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Cilan Goldthred Home">
+        <img
+          src="assets/images/logo.png"
+          alt="Cilan Goldthred"
+          class="brand-logo"
+        />
+        <span class="brand-tagline-pill" id="brand-tagline-pill">Handmade Crochet</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#about" class="nav-link">About the Maker</a>
+        <a href="#custom-orders" class="nav-link">Custom Orders</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn-outline btn-sm bag-trigger-btn"
+          id="open-bag-btn"
+          aria-label="Open order bag"
+        >
+          <span class="bag-icon" aria-hidden="true">&#128717;</span>
+          <span>Bag</span>
+          <span class="bag-count-pill" id="header-bag-count">0</span>
+        </button>
+
+        <a
+          href="https://wa.me/94766479752?text=Hi%20Cilan%20Goldthred!%20I%20would%20love%20to%20inquire%20about%20placing%20a%20crochet%20order."
+          class="btn btn-primary btn-sm whatsapp-link"
+          data-wa-message="Hi Cilan Goldthred! I would love to inquire about placing a crochet order."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="wa-icon" aria-hidden="true"></span>
+          Order on WhatsApp
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#gallery" class="mobile-nav-link">Product Gallery</a>
+        <a href="#about" class="mobile-nav-link">About the Maker</a>
+        <a href="#custom-orders" class="mobile-nav-link">Custom Orders</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a href="admin.html" class="mobile-nav-link">Admin Studio Login</a>
+        <a
+          href="https://wa.me/94766479752?text=Hi%20Cilan%20Goldthred!%20I%27d%20love%20to%20order%20a%20handmade%20crochet%20piece."
+          class="btn btn-primary whatsapp-link"
+          data-wa-message="Hi Cilan Goldthred! I'd love to order a handmade crochet piece."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="wa-icon" aria-hidden="true"></span>
+          Chat on WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow" id="hero-eyebrow">Slow-crafted with love • Made to order</span>
+          <h1 id="hero-title">Heirloom crochet, stitched with a mother’s warmth.</h1>
+          <p class="hero-lead" id="hero-lead">
+            From huggable amigurumi companions and heirloom baby blankets to sunny market totes and cozy home accents — every piece is crocheted by hand, one gentle loop at a time.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#gallery" class="btn btn-primary btn-lg">
+              Explore the Gallery
+            </a>
+            <a href="#custom-orders" class="btn btn-outline btn-lg">
+              Request a Custom Piece
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Studio promises">
+            <li>
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <span>100% Soft Cotton &amp; Merino</span>
+            </li>
+            <li>
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <span>Custom Colors &amp; Sizing</span>
+            </li>
+            <li>
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <span>Gift-Ready Packaging</span>
+            </li>
+          </ul>
+
+          <!-- Refined Studio Spotlight Grid -->
+          <div class="hero-spotlight-block">
+            <div class="spotlight-header">
+              <span class="spotlight-kicker">Signature Collections</span>
+              <a href="#gallery" class="spotlight-all-link">View all &rarr;</a>
+            </div>
+            <div class="hero-spotlight" id="hero-spotlight" aria-label="Featured handmade categories">
+              <a href="#gallery" class="spotlight-chip" data-jump-filter="dresses">
+                <div class="spotlight-thumb">
+                  <img src="assets/images/spotlight-baby-dresses.jpg" alt="Handmade crochet baby dress and booties" />
+                </div>
+                <div class="spotlight-meta">
+                  <span class="spotlight-name">Baby Dresses</span>
+                  <span class="spotlight-sub">Explore &rarr;</span>
+                </div>
+              </a>
+              <a href="#gallery" class="spotlight-chip" data-jump-filter="tops">
+                <div class="spotlight-thumb">
+                  <img src="assets/images/spotlight-crochet-tops.jpg" alt="Handmade sage granny-square crochet top" />
+                </div>
+                <div class="spotlight-meta">
+                  <span class="spotlight-name">Crochet Tops</span>
+                  <span class="spotlight-sub">Explore &rarr;</span>
+                </div>
+              </a>
+              <a href="#gallery" class="spotlight-chip" data-jump-filter="baby-sets">
+                <div class="spotlight-thumb">
+                  <img src="assets/images/spotlight-sets-hats.jpg" alt="Handmade white pom-pom baby beanie" />
+                </div>
+                <div class="spotlight-meta">
+                  <span class="spotlight-name">Sets &amp; Hats</span>
+                  <span class="spotlight-sub">Explore &rarr;</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-crochet.jpg"
+              alt="Handmade crochet teddy bear, folded baby blanket, wooden crochet hook, and warm cotton yarn skeins on a sunlit wooden table"
+              loading="eager"
+            />
+          </div>
+          <div class="hero-float-card">
+            <span class="float-badge">Direct from the Studio</span>
+            <p>Each piece takes 4–18 hours of dedicated handwork and ships wrapped in reusable cotton ribbon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Curated Collection</span>
+          <h2>Handmade Pieces for Home &amp; Heart</h2>
+          <p>
+            Browse signature designs across our studio categories. Every item is priced in LKR (Rs.) and can be ordered directly into your bag or customized in your favorite yarn palette.
+          </p>
+        </div>
+
+        <!-- Category Filter Controls (Populated dynamically by js/main.js) -->
+        <div class="gallery-controls">
+          <div class="filter-pills" id="gallery-filter-pills" role="tablist" aria-label="Filter products by category"></div>
+
+          <div class="gallery-search">
+            <label for="product-search" class="sr-only">Search handmade items</label>
+            <input
+              type="search"
+              id="product-search"
+              placeholder="Search dress, top, beanie, set..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <!-- Dynamic Product Grid (Populated by js/main.js) -->
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="gallery-empty" hidden>
+          <p>No crochet pieces matched your search. Try another keyword or view all categories.</p>
+          <button type="button" class="btn btn-outline" id="reset-filters-btn">Show All Pieces</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Maker Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="maker-frame">
+            <img
+              src="assets/images/maker-portrait.jpg"
+              alt="My mother smiling warmly while crocheting a cream and terracotta blanket in her sunlit living room studio"
+              loading="lazy"
+            />
+          </div>
+          <blockquote class="maker-quote">
+            “When I crochet a baby blanket or a little bear, I always picture the quiet mornings and warm memories it will hold.”
+          </blockquote>
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">About the Maker</span>
+          <h2>Meet the Hands Behind Every Stitch</h2>
+          <p class="about-lead">
+            Cilan Goldthred began at our family dining table — a place filled with steaming tea, wooden hooks, and baskets of soft cotton yarn.
+          </p>
+          <p>
+            For over twenty years, my mother has turned simple skeins of yarn into keepsakes for family, friends, and new arrivals. What started as handmade gifts for loved ones grew into this little studio so anyone can bring that same unhurried, home-stitched comfort into their home.
+          </p>
+          <p>
+            Unlike factory-made knits, no two stitches are rushed. She carefully selects breathable, skin-gentle yarns, weaves in every loose end by hand, and inspects every seam so each piece lasts for years to come.
+          </p>
+
+          <div class="maker-pillars">
+            <div class="pillar-card">
+              <span class="pillar-number">20+</span>
+              <span class="pillar-label">Years of Craft</span>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-number">100%</span>
+              <span class="pillar-label">Hand-Crocheted</span>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-number">Small</span>
+              <span class="pillar-label">Mindful Batches</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a
+              href="https://wa.me/94766479752?text=Hi%20Cilan%20Goldthred!%20I%20loved%20reading%20your%20story%20and%20would%20like%20to%20ask%20about%20an%20order."
+              class="btn btn-primary whatsapp-link"
+              data-wa-message="Hi Cilan Goldthred! I loved reading your story and would like to ask about an order."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Say Hello on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Orders Section -->
+    <section class="section custom-section" id="custom-orders">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Made Just For You</span>
+          <h2>Custom Orders &amp; Personal Touches</h2>
+          <p>
+            Planning a baby shower, matching your nursery palette, or dreaming up a custom bag size? Build your request below to log it directly with our studio and send it via WhatsApp.
+          </p>
+        </div>
+
+        <div class="custom-layout">
+          <!-- Left: Process, Care Details & Editorial Inspiration Gallery -->
+          <div class="custom-info">
+            <div class="process-card">
+              <h3>How Custom Orders Work</h3>
+              <ol class="process-steps">
+                <li>
+                  <span class="step-num">1</span>
+                  <div>
+                    <strong>Choose Your Piece &amp; Palette</strong>
+                    <p>Pick a category, favorite yarn shades, and any special sizing or name tag details.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="step-num">2</span>
+                  <div>
+                    <strong>Confirm Yarn &amp; Timeline</strong>
+                    <p>We’ll reply on WhatsApp within 24 hours with yarn photos, exact pricing, and completion dates.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="step-num">3</span>
+                  <div>
+                    <strong>Handcrafted &amp; Wrapped</strong>
+                    <p>Once finished, we send progress photos before wrapping your piece for pickup or shipping.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="details-grid">
+              <div class="detail-tile">
+                <h4>Turnaround Time</h4>
+                <p>Hats &amp; carriers: <strong>3–5 days</strong>. Tops &amp; baby dresses: <strong>6–10 days</strong>. Full 4-piece sets &amp; blankets: <strong>10–16 days</strong>.</p>
+              </div>
+              <div class="detail-tile">
+                <h4>Yarn &amp; Care</h4>
+                <p>Soft combed cotton &amp; baby-safe merino. Hand wash gently in cool water and lay flat on a towel to dry.</p>
+              </div>
+            </div>
+
+            <!-- Refined Custom Style Inspiration Grid -->
+            <div class="inspiration-showcase">
+              <div class="inspiration-header">
+                <h3>Custom Style Inspiration</h3>
+                <span class="inspiration-hint">Select a style to pre-fill form</span>
+              </div>
+              <div class="custom-inspiration" aria-label="Custom order style examples">
+                <button type="button" class="inspire-card" data-custom-preset="Baby Dresses">
+                  <div class="inspire-thumb">
+                    <img src="assets/images/inspire-custom-frocks.jpg" alt="Custom coral-peach and ivory shell crochet baby frock" loading="lazy" />
+                    <span class="inspire-badge">Custom Sizing</span>
+                  </div>
+                  <div class="inspire-caption">
+                    <strong>Custom Baby Frocks</strong>
+                    <span>Use style &rarr;</span>
+                  </div>
+                </button>
+                <button type="button" class="inspire-card" data-custom-preset="Crochet Tops">
+                  <div class="inspire-thumb">
+                    <img src="assets/images/inspire-custom-tops.jpg" alt="Custom coral and cream ruffle crochet top" loading="lazy" />
+                    <span class="inspire-badge">Made to Fit</span>
+                  </div>
+                  <div class="inspire-caption">
+                    <strong>Made-to-Fit Tops</strong>
+                    <span>Use style &rarr;</span>
+                  </div>
+                </button>
+                <button type="button" class="inspire-card" data-custom-preset="Bags & Decor">
+                  <div class="inspire-thumb">
+                    <img src="assets/images/inspire-everyday-carriers.jpg" alt="Custom caramel and cream mesh crochet bottle carrier" loading="lazy" />
+                    <span class="inspire-badge">Color Matched</span>
+                  </div>
+                  <div class="inspire-caption">
+                    <strong>Everyday Carriers</strong>
+                    <span>Use style &rarr;</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Custom Order Builder -->
+          <form class="custom-builder card" id="custom-order-form">
+            <h3>Quick Custom Request</h3>
+            <p class="form-sub">Saves your request directly to our studio queue and prepares a WhatsApp message.</p>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="custom-name">Your Name</label>
+                <input type="text" id="custom-name" name="name" placeholder="e.g., Maya" required />
+              </div>
+              <div class="form-group">
+                <label for="custom-phone">WhatsApp / Phone</label>
+                <input type="tel" id="custom-phone" name="phone" placeholder="e.g., 077 123 4567" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="custom-category">Item Type</label>
+              <select id="custom-category" name="category"></select>
+            </div>
+
+            <div class="form-group">
+              <span class="field-label">Preferred Color Palette</span>
+              <div class="palette-picker" role="radiogroup" aria-label="Preferred color palette">
+                <button type="button" class="swatch-btn is-selected" data-palette="Warm Terracotta & Cream">
+                  <span class="swatch-dot" style="background: linear-gradient(135deg, #c46a4b 50%, #f6efe4 50%);"></span>
+                  Terracotta &amp; Cream
+                </button>
+                <button type="button" class="swatch-btn" data-palette="Sage Meadow & Linen">
+                  <span class="swatch-dot" style="background: linear-gradient(135deg, #6e8268 50%, #efe6d8 50%);"></span>
+                  Sage &amp; Linen
+                </button>
+                <button type="button" class="swatch-btn" data-palette="Honey Ochre & Oatmeal">
+                  <span class="swatch-dot" style="background: linear-gradient(135deg, #d69a4a 50%, #f7f1e7 50%);"></span>
+                  Honey &amp; Oatmeal
+                </button>
+                <button type="button" class="swatch-btn" data-palette="Dusty Rose & Ivory">
+                  <span class="swatch-dot" style="background: linear-gradient(135deg, #c98884 50%, #fbf8f3 50%);"></span>
+                  Dusty Rose &amp; Ivory
+                </button>
+                <button type="button" class="swatch-btn" data-palette="Custom Palette (Let's Discuss)">
+                  <span class="swatch-dot" style="background: conic-gradient(#c46a4b, #d69a4a, #6e8268, #c98884, #c46a4b);"></span>
+                  Let’s Discuss
+                </button>
+              </div>
+              <input type="hidden" id="custom-palette" value="Warm Terracotta & Cream" />
+            </div>
+
+            <div class="form-group">
+              <label for="custom-notes">Size, Gift Note, or Special Details</label>
+              <textarea
+                id="custom-notes"
+                name="notes"
+                rows="3"
+                placeholder="e.g., Newborn gift set needed by the 20th, or daisy tote with longer strap..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                <span class="wa-icon" aria-hidden="true"></span>
+                Submit &amp; Send on WhatsApp
+              </button>
+              <button type="button" class="btn btn-ghost btn-sm" id="copy-request-btn">
+                Copy Message Instead
+              </button>
+            </div>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Reviews Strip -->
+    <section class="section reviews-section" aria-label="Customer notes">
+      <div class="container">
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact & WhatsApp Order Banner -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-content">
+            <span class="eyebrow">Let’s Make Something Warm</span>
+            <h2>Ready to Order or Ask a Question?</h2>
+            <p>
+              Orders are handled personally via our order bag and WhatsApp so we can confirm yarn colors, timelines, and delivery or local pickup with zero guesswork.
+            </p>
+            <div class="contact-cta-row">
+              <a
+                href="https://wa.me/94766479752?text=Hi%20Cilan%20Goldthred!%20I%27d%20love%20to%20place%20an%20order%20or%20ask%20about%20your%20handmade%20crochet%20items."
+                class="btn btn-whatsapp btn-lg whatsapp-link"
+                data-wa-message="Hi Cilan Goldthred! I'd love to place an order or ask about your handmade crochet items."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="wa-icon" aria-hidden="true"></span>
+                WhatsApp: <span id="contact-wa-display">076 647 9752</span>
+              </a>
+              <a href="mailto:kaveesharashmika0045@gmail.com" class="btn btn-outline btn-lg" id="email-link">
+                Send an Email
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-meta">
+            <div class="meta-item">
+              <span class="meta-label">WhatsApp Orders</span>
+              <a href="https://wa.me/94766479752" target="_blank" rel="noopener noreferrer" class="meta-link" id="meta-wa-link">
+                <strong id="meta-wa-display">076 647 9752</strong>
+              </a>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Email</span>
+              <a href="mailto:kaveesharashmika0045@gmail.com" class="meta-link" id="meta-email-link">
+                <strong id="meta-email-display">kaveesharashmika0045@gmail.com</strong>
+              </a>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Currency &amp; Hours</span>
+              <strong id="meta-hours-display">All prices in LKR (Rs.) • Mon – Sat, 9 AM – 7 PM</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="footer-logo-link" aria-label="Cilan Goldthred Home">
+          <img src="assets/images/logo.png" alt="Cilan Goldthred" class="footer-logo" />
+        </a>
+        <p>Hand-stitched crochet made by Mom with patience, natural yarns, and warmth.</p>
+        <p class="footer-contact-line">
+          WhatsApp: <a href="https://wa.me/94766479752" target="_blank" rel="noopener noreferrer" id="footer-wa-link">076 647 9752</a>
+          <span class="dot-sep" aria-hidden="true">•</span>
+          <a href="mailto:kaveesharashmika0045@gmail.com" id="footer-email-link">kaveesharashmika0045@gmail.com</a>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About the Maker</a>
+        <a href="#custom-orders">Custom Orders</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html" class="footer-admin-link">Admin Login</a>
+      </div>
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> <span data-shop-name>Cilan Goldthred</span>. Crafted with care.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View & Order Modal -->
+  <div class="modal-backdrop" id="product-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close product details">
+        &times;
+      </button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="product-category" id="modal-category"></span>
+          <h3 id="modal-title"></h3>
+          <p class="modal-price" id="modal-price"></p>
+          <p class="modal-description" id="modal-description"></p>
+
+          <dl class="modal-specs" id="modal-specs"></dl>
+
+          <div class="modal-order-controls">
+            <div class="qty-control" aria-label="Quantity">
+              <button type="button" id="modal-qty-dec" aria-label="Decrease quantity">&minus;</button>
+              <span id="modal-qty-val">1</span>
+              <button type="button" id="modal-qty-inc" aria-label="Increase quantity">+</button>
+            </div>
+
+            <div class="form-group modal-note-group">
+              <label for="modal-color-note">Color / Size Note (Optional)</label>
+              <input
+                type="text"
+                id="modal-color-note"
+                placeholder="e.g., 3–6m, or swap scarf to dusty rose"
+              />
+            </div>
+          </div>
+
+          <div class="modal-cta-stack">
+            <button type="button" id="modal-add-bag-btn" class="btn btn-primary btn-lg btn-full">
+              Add to Order Bag
+            </button>
+            <a
+              href="#"
+              id="modal-wa-btn"
+              class="btn btn-whatsapp btn-sm btn-full"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="wa-icon" aria-hidden="true"></span>
+              Quick Inquire on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Bag & Checkout Modal -->
+  <div class="modal-backdrop" id="bag-modal" hidden role="dialog" aria-modal="true" aria-labelledby="bag-modal-title">
+    <div class="modal-dialog bag-dialog">
+      <button type="button" class="modal-close" id="bag-modal-close" aria-label="Close order bag">
+        &times;
+      </button>
+
+      <div id="bag-view-active">
+        <div class="bag-header">
+          <span class="eyebrow">Your Order Bag</span>
+          <h3 id="bag-modal-title">Review &amp; Place Order</h3>
+        </div>
+
+        <div id="bag-items-container" class="bag-items-list"></div>
+
+        <div id="bag-empty-view" class="bag-empty-box" hidden>
+          <p>Your order bag is currently empty. Browse the gallery to add handmade crochet pieces!</p>
+          <button type="button" class="btn btn-primary btn-sm" id="bag-browse-btn">Browse Gallery</button>
+        </div>
+
+        <form id="bag-checkout-form" hidden>
+          <div class="bag-summary-bar">
+            <span>Estimated Total</span>
+            <strong id="bag-subtotal-display">Rs. 0</strong>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="checkout-name">Your Name *</label>
+              <input type="text" id="checkout-name" required placeholder="e.g., Nethmi Perera" />
+            </div>
+            <div class="form-group">
+              <label for="checkout-phone">WhatsApp / Phone Number *</label>
+              <input type="tel" id="checkout-phone" required placeholder="e.g., 077 412 8890" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="checkout-delivery">Fulfillment</label>
+              <select id="checkout-delivery">
+                <option value="Delivery">Islandwide Delivery</option>
+                <option value="Studio Pickup">Studio Pickup</option>
+              </select>
+            </div>
+            <div class="form-group" id="checkout-address-group">
+              <label for="checkout-address">Delivery Address / City *</label>
+              <input type="text" id="checkout-address" required placeholder="House no, Street, City" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="checkout-notes">Gift Message or General Note (Optional)</label>
+            <textarea id="checkout-notes" rows="2" placeholder="Ribbon color, needed-by date, or gift card note..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-full">
+            Confirm &amp; Place Order
+          </button>
+        </form>
+      </div>
+
+      <!-- Order Confirmation Receipt -->
+      <div id="bag-view-receipt" class="order-receipt" hidden>
+        <div class="receipt-badge">&#10003; Order Placed</div>
+        <h3>Thank you! Your order is recorded.</h3>
+        <p class="receipt-order-id">Order Reference: <strong id="receipt-id-code">#CG-1004</strong></p>
+        <p class="receipt-sub">
+          We’ve saved your order for our studio maker. Click below to send your order reference directly to WhatsApp so we can confirm yarn shades and timelines!
+        </p>
+        <div class="receipt-summary-box" id="receipt-summary-box"></div>
+        <div class="receipt-actions">
+          <a href="#" id="receipt-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg btn-full">
+            <span class="wa-icon" aria-hidden="true"></span>
+            Send Order on WhatsApp
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" id="receipt-done-btn">
+            Continue Browsing
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Toast & WhatsApp Quick Button -->
+  <div class="store-toast" id="store-toast" hidden role="status" aria-live="polite"></div>
+
+  <a
+    href="https://wa.me/94766479752?text=Hi%20Cilan%20Goldthred!%20I%27m%20browsing%20your%20crochet%20gallery%20and%20have%20a%20quick%20question."
+    class="floating-wa whatsapp-link"
+    data-wa-message="Hi Cilan Goldthred! I'm browsing your crochet gallery and have a quick question."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp (076 647 9752)"
+  >
+    <span class="wa-icon" aria-hidden="true"></span>
+    <span class="floating-wa-label">Order via WhatsApp</span>
+  </a>
+
+  <script src="js/store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
