@@ -141,14 +141,7 @@
   function showLoginGate() {
     document.getElementById("login-view").hidden = false;
     document.getElementById("admin-shell").hidden = true;
-    const store = Store.loadStore();
-    const isDefault = Store.verifyAdminLogin("admin", "cilan2026");
-    const hint = document.getElementById("login-default-hint");
-    if (hint) hint.hidden = !isDefault;
     document.getElementById("login-password").value = "";
-    if (store.adminAuth && store.adminAuth.username) {
-      document.getElementById("login-username").placeholder = store.adminAuth.username;
-    }
   }
 
   function enterAdminWorkspace(username) {
